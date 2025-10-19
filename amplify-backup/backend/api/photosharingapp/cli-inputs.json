@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "serviceConfiguration": {
+    "apiName": "photosharingapp",
+    "serviceName": "AppSync",
+    "defaultAuthType": {
+      "mode": "API_KEY",
+      "expirationTime": 365,
+      "apiKeyExpirationDate": "2026-09-23T07:09:16.178Z",
+      "keyDescription": "public access for photo sharing app"
+    },
+    "conflictResolution": {},
+    "additionalAuthTypes": []
+  }
+}

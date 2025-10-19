@@ -1,0 +1,16 @@
+{
+  "projectName": "photosharingapp",
+  "envName": "dev",
+  "defaultEditor": "vscode",
+  "frontend": "javascript",
+  "framework": "react",
+  "auth": {
+    "service": "Cognito",
+    "provider": "awscloudformation"
+  },
+  "api": {
+    "service": "AppSync",
+    "provider": "awscloudformation"
+  },
+  "appId": "d1z1ts0ibmt2tr"
+}

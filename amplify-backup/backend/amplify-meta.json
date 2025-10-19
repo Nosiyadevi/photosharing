@@ -1,0 +1,88 @@
+{
+  "providers": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-photosharingapp-dev-8fbf2-authRole",
+      "UnauthRoleArn": "arn:aws:iam::603490502705:role/amplify-photosharingapp-dev-8fbf2-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::603490502705:role/amplify-photosharingapp-dev-8fbf2-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-photosharingapp-dev-8fbf2-deployment",
+      "UnauthRoleName": "amplify-photosharingapp-dev-8fbf2-unauthRole",
+      "StackName": "amplify-photosharingapp-dev-8fbf2",
+      "StackId": "arn:aws:cloudformation:us-east-1:603490502705:stack/amplify-photosharingapp-dev-8fbf2/1009dcd0-97d7-11f0-8cc8-1209ffd592e9",
+      "AmplifyAppId": "d1z1ts0ibmt2tr"
+    }
+  },
+  "api": {
+    "photosharingapp": {
+      "service": "AppSync",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [],
+      "output": {
+        "authConfig": {
+          "defaultAuthentication": {
+            "authenticationType": "API_KEY",
+            "apiKeyConfig": {
+              "apiKeyExpirationDays": 365,
+              "apiKeyExpirationDate": "2026-09-23T07:09:16.178Z",
+              "description": "public access for photo sharing app"
+            }
+          },
+          "additionalAuthenticationProviders": []
+        },
+        "GraphQLAPIIdOutput": "3etu62cq6ndsxmayolyogzg46u",
+        "GraphQLAPIEndpointOutput": "https://kom7qifmdfchfnmpfhx7jh42m4.appsync-api.us-east-1.amazonaws.com/graphql",
+        "GraphQLAPIKeyOutput": "da2-ufznwtokvzbjdctgoq3cqlqgea"
+      },
+      "lastPushTimeStamp": "2025-09-23T13:24:57.725Z",
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-photosharingapp-dev-8fbf2-deployment/amplify-cfn-templates/api/cloudformation-template.json",
+        "logicalId": "apiphotosharingapp"
+      },
+      "lastPushDirHash": "RFPeljTiw5Xn9wSebg+mzeb/NcA="
+    }
+  },
+  "auth": {
+    "photosharingappa51294b8": {
+      "service": "Cognito",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [],
+      "customAuth": false,
+      "frontendAuthConfig": {
+        "socialProviders": [],
+        "usernameAttributes": [
+          "EMAIL"
+        ],
+        "signupAttributes": [
+          "EMAIL"
+        ],
+        "passwordProtectionSettings": {
+          "passwordPolicyMinLength": 8,
+          "passwordPolicyCharacters": []
+        },
+        "mfaConfiguration": "OFF",
+        "mfaTypes": [
+          "SMS"
+        ],
+        "verificationMechanisms": [
+          "EMAIL"
+        ]
+      },
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-photosharingapp-dev-8fbf2-deployment/amplify-cfn-templates/auth/photosharingappa51294b8-cloudformation-template.json",
+        "logicalId": "authphotosharingappa51294b8"
+      },
+      "lastPushTimeStamp": "2025-09-23T13:24:57.750Z",
+      "output": {
+        "UserPoolId": "us-east-1_gD7c8Q9Wd",
+        "AppClientIDWeb": "20ekkm8cgqp00puu1pq37ta1kc",
+        "AppClientID": "74gc12642ur56gj9dlfhk835bk",
+        "IdentityPoolId": "us-east-1:ba31501f-447f-497d-bcad-0da166af62d5",
+        "UserPoolArn": "arn:aws:cognito-idp:us-east-1:603490502705:userpool/us-east-1_gD7c8Q9Wd",
+        "IdentityPoolName": "photosharingappa51294b8_identitypool_a51294b8__dev",
+        "UserPoolName": "photosharingappa51294b8_userpool_a51294b8",
+        "HostedUIDomain": "photosharingapp10f15da2-10f15da2-dev",
+        "OAuthMetadata": "{\"AllowedOAuthFlows\":[\"code\"],\"AllowedOAuthScopes\":[\"phone\",\"email\",\"openid\",\"profile\",\"aws.cognito.signin.user.admin\"],\"CallbackURLs\":[\"http://localhost:3000/\"],\"LogoutURLs\":[\"http://localhost:3000/\"]}"
+      }
+    }
+  }
+}
